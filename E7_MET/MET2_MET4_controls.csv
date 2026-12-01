@@ -1,0 +1,5 @@
+﻿test;channel;mode;comparison_instrument;comparison_V;IVS_or_DL24_min_V;IVS_or_DL24_max_V;SOC_pct;source
+MET2;VBAT;OB;DT9207A;13.27;13.15;13.17;49;operator report
+MET2;VOUT;OB;DT9207A;12.02;11.98;11.98;49;operator report
+MET3;EXT5V;"OL (requested; not independently logged)";DT9207A;5.170;5.171;5.171;;operator report
+MET4;Mean Well;"no load (requested; not independently logged)";DT9207A;24.3;24.4;24.4;;operator report, DL24 comparison
